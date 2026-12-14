@@ -7,6 +7,8 @@ export default function ProfileScreen() {
     <SafeAreaView style={styles.container}>
       <Ionicons name="person-circle-outline" size={80} color="#FF8C00" />
       <Text style={styles.title}>Profil Pelanggan</Text>
+      <Text style={styles.name}>John Doe</Text>
+      <Text style={styles.email}>john.doe@gmail.com</Text>
     </SafeAreaView>
   );
 }
@@ -14,4 +16,6 @@ export default function ProfileScreen() {
 const styles = StyleSheet.create({
   container: { flex: 1, alignItems: 'center', justifyContent: 'center', backgroundColor: '#FFFFFF' },
   title: { fontSize: 20, fontWeight: 'bold', marginTop: 8 },
+  name: { fontSize: 18, fontWeight: 'bold', marginTop: 16 },
+  email: { fontSize: 16, color: '#666', marginTop: 4 },
 });
